@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "title": "Permanent session delete",
+    "description": "Adds a “Delete permanently” item to the session row menu that removes the session log from disk and drops the row from the sidebar.",
+    "detail": "docs/DETAIL.en.md"
+  },
+  "action": "Delete permanently…",
+  "deleting": "Deleting…",
+  "confirm": "Permanently delete “{title}”?\n\nThe session log is removed from disk, the row leaves the sidebar, and nothing is reloaded. This cannot be undone.",
+  "failed": "Delete failed: {message}"
+}

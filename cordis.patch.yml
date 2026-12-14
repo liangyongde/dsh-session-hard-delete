@@ -1,0 +1,4 @@
+- insert:
+    - id: session-hard-delete
+      name: dsh-session-hard-delete
+      config: {}
